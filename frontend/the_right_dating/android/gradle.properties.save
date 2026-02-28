@@ -1,0 +1,4 @@
+org.gradle.java.home=/Applications/Android Studio.app/Contents/jbr/Contents/Home
+xorg.gradle.jvmargs=-Xmx4G
+android.useAndroidX=true
+android.enableJetifier=true
